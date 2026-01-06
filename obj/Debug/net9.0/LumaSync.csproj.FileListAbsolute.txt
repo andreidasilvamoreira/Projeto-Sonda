@@ -1,0 +1,28 @@
+C:\Users\dedei\LumaSync\bin\Debug\net9.0\LumaSync.exe
+C:\Users\dedei\LumaSync\bin\Debug\net9.0\LumaSync.deps.json
+C:\Users\dedei\LumaSync\bin\Debug\net9.0\LumaSync.runtimeconfig.json
+C:\Users\dedei\LumaSync\bin\Debug\net9.0\LumaSync.dll
+C:\Users\dedei\LumaSync\bin\Debug\net9.0\LumaSync.pdb
+C:\Users\dedei\LumaSync\obj\Debug\net9.0\LumaSync.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dedei\LumaSync\obj\Debug\net9.0\LumaSync.AssemblyInfoInputs.cache
+C:\Users\dedei\LumaSync\obj\Debug\net9.0\LumaSync.AssemblyInfo.cs
+C:\Users\dedei\LumaSync\obj\Debug\net9.0\LumaSync.csproj.CoreCompileInputs.cache
+C:\Users\dedei\LumaSync\obj\Debug\net9.0\LumaSync.dll
+C:\Users\dedei\LumaSync\obj\Debug\net9.0\refint\LumaSync.dll
+C:\Users\dedei\LumaSync\obj\Debug\net9.0\LumaSync.pdb
+C:\Users\dedei\LumaSync\obj\Debug\net9.0\LumaSync.genruntimeconfig.cache
+C:\Users\dedei\LumaSync\obj\Debug\net9.0\ref\LumaSync.dll
+C:\Users\dedei\OneDrive\Área de Trabalho\LumaSync\bin\Debug\net9.0\LumaSync.exe
+C:\Users\dedei\OneDrive\Área de Trabalho\LumaSync\bin\Debug\net9.0\LumaSync.deps.json
+C:\Users\dedei\OneDrive\Área de Trabalho\LumaSync\bin\Debug\net9.0\LumaSync.runtimeconfig.json
+C:\Users\dedei\OneDrive\Área de Trabalho\LumaSync\bin\Debug\net9.0\LumaSync.dll
+C:\Users\dedei\OneDrive\Área de Trabalho\LumaSync\bin\Debug\net9.0\LumaSync.pdb
+C:\Users\dedei\OneDrive\Área de Trabalho\LumaSync\obj\Debug\net9.0\LumaSync.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dedei\OneDrive\Área de Trabalho\LumaSync\obj\Debug\net9.0\LumaSync.AssemblyInfoInputs.cache
+C:\Users\dedei\OneDrive\Área de Trabalho\LumaSync\obj\Debug\net9.0\LumaSync.AssemblyInfo.cs
+C:\Users\dedei\OneDrive\Área de Trabalho\LumaSync\obj\Debug\net9.0\LumaSync.csproj.CoreCompileInputs.cache
+C:\Users\dedei\OneDrive\Área de Trabalho\LumaSync\obj\Debug\net9.0\LumaSync.dll
+C:\Users\dedei\OneDrive\Área de Trabalho\LumaSync\obj\Debug\net9.0\refint\LumaSync.dll
+C:\Users\dedei\OneDrive\Área de Trabalho\LumaSync\obj\Debug\net9.0\LumaSync.pdb
+C:\Users\dedei\OneDrive\Área de Trabalho\LumaSync\obj\Debug\net9.0\LumaSync.genruntimeconfig.cache
+C:\Users\dedei\OneDrive\Área de Trabalho\LumaSync\obj\Debug\net9.0\ref\LumaSync.dll
